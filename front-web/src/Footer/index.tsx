@@ -7,7 +7,7 @@ function Footer() {
   return (
     <footer className="main-footer">
       App desenvolvido durante a 2ª ed. do evento Semana DevSuperior
-      <div>
+      <div className="footer-icons">
         <a href="https://www.youtube.com/c/DevSuperior" target="_new">
             <YouTubeIcon />
         </a>
@@ -19,7 +19,7 @@ function Footer() {
         </a>
       </div>
     </footer>
-  );
+  )
 }
 
 export default Footer;
